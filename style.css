@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5dc;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-family: "Georgia", serif;
+    font-size: 36px;
+    margin: 0;
+}
+
+h2 {
+    font-family: "Courier New", monospace;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+section {
+    padding: 20px 50px;
+}
+
+section p {
+    font-size: 12px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+section img {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
